@@ -1,0 +1,9 @@
+Компілятор: 0.8.30+commit.73712a01.Emscripten.clang
+EVM-версія: prague
+Попередження:
+Warning: SPDX license identifier not provided in source file. Before publishing, consider adding a comment containing "SPDX-License-Identifier: <SPDX-License>" to each source file. Use "SPDX-License-Identifier: UNLICENSED" for non-open-source code. Please see https://spdx.org for more information.
+--> myFirstContract.sol
+ABI: [{"inputs":[{"internalType":"string","name":"name","type":"string"}],"stateMutability":"nonpayable","type":"constructor"},{"inputs":[],"name":"greet","outputs":[{"internalType":"string","name":"","type":"string"}],"stateMutability":"view","type":"function"}]
+Функції: {"greet()":"cfae3217"}
+Розмір байт-коду розгортання: 2078 байт, коду контракту: 505 байт
+Збережено: build/GreetingContract.json

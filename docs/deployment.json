@@ -1,0 +1,17 @@
+{
+  "network": "Sepolia (chainId 11155111)",
+  "contractAddress": "0xb3c12C266afe56a1241b2cFC132899798B9B8B0D",
+  "txHash": "0x2c43cd50fc76253a1a27335a756d665668537bd856f647ee49cfe0f8d74e14c7",
+  "from": "0xaBa34Bf65B6f1c5a5bfcb8a8Cd9d1FcF2da75B09",
+  "blockNumber": 12306231,
+  "timestamp": "2026-12-10T02:51:24.000Z",
+  "status": 1,
+  "gasUsed": "1124266",
+  "gasLimit": "1134356",
+  "gasPriceGwei": "1.500697173",
+  "feeEth": "0.001687182807900018",
+  "constructorArgs": "000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000094f6c656b73616e64720000000000000000000000000000000000000000000000",
+  "bytecodeMatches": true,
+  "deployedCodeMatches": true,
+  "greet": "Hello, my name is Oleksandr"
+}
